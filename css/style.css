@@ -104,10 +104,32 @@
 	#contacts .contacts_ya_map {position: relative; width: 90vw; height: 95vw; margin: 0 0 0 5vw; border-radius: 2.5vw; overflow: hidden;}
 	#contacts .contacts_ya_map iframe {width: 100%; height: 100%;}
 	
+	#disclosure {position: relative; width: 100vw; padding: 32vw 0 15vw 0;}
+	#disclosure .disclosure_title {position: relative; width: 90vw; margin: 0 0 4vw 5vw; text-transform: uppercase; font-size: 290%; color: #000; font-weight: 600; line-height: 115%;}
+	#disclosure .disclosure_subtitle {position: relative; width: 90vw; margin: 0 0 5vw 5vw; color: #ac1b42; font-size: 175%; line-height: 125%;}
+	#disclosure .disclosure_text {position: relative; width: 90vw; margin: 0 0 10vw 5vw; font-size: 155%; line-height: 140%; color: #000;}
+	#disclosure .disclosure_list {position: relative; display: flex; flex-direction: column; width: 90vw; margin: 0 0 10vw 5vw;}
+	#disclosure .disclosure_list .disclosure_list_item {display: block; position: relative; width: 90vw; margin: 0 0 5vw 0; padding: 7vw 5vw; box-sizing: border-box; border: 0.25vw solid #f7f7f7; border-top: 1vw solid #ac1b42; background: #fff; text-decoration: none; transition: box-shadow 0.3s ease;}
+	#disclosure .disclosure_list .disclosure_list_item:last-child {margin: 0;}
+	#disclosure .disclosure_list .disclosure_list_item:hover {box-shadow: 0 4vw 8vw rgba(172, 27, 66, 0.15);}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_img {position: relative; width: 8vw; margin: 0 0 5vw 0; line-height: 0;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_img img {width: 100%;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_name {position: relative; margin: 0 0 3vw 0; color: #000; font-size: 175%; font-weight: 500; line-height: 125%; transition: color 0.3s ease;}
+	#disclosure .disclosure_list .disclosure_list_item:hover .disclosure_list_item_name {color: #ac1b42;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_text {position: relative; margin: 0 0 5vw 0; color: #505050; font-size: 130%; line-height: 140%;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_meta {position: relative; display: flex; justify-content: space-between; align-items: baseline; font-size: 125%; color: #ac1b42;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_meta .disclosure_list_item_size {color: #505050; text-transform: uppercase;}
+	#disclosure .disclosure_back {position: relative; width: 90vw; margin: 0 0 0 5vw; font-size: 140%;}
+	#disclosure .disclosure_back a {color: #505050; text-decoration: none;}
+	#disclosure .disclosure_back a:hover {color: #ac1b42;}
+
 	footer {position: relative; width: 100vw; background: #f7f7f7; padding: 10vw 0; text-align: center;}
 	footer .footer_content {position: relative; width: 90vw; margin: 0 auto;}
 	footer .footer_content p {font-size: 140%; margin: 2vw 0; color: #505050;}
-	
+	footer .footer_content .footer_link {margin: 6vw 0 0 0;}
+	footer .footer_content .footer_link a {color: #505050; text-decoration: none; border-bottom: 0.25vw solid rgba(80, 80, 80, 0.3); padding: 0 0 1vw 0; transition: color 0.3s ease, border-color 0.3s ease;}
+	footer .footer_content .footer_link a:hover {color: #ac1b42; border-color: #ac1b42;}
+
 	.vcms__popup-check {display: none;}
 	.vcms__popup {position: fixed; z-index: 1000; top: 0; left: 0; right: 0; bottom: 0; background: transparent; display: flex; opacity: 0; visibility: hidden; transition: all 0s ease-in-out;}
 	.vcms__popup-check:checked + .vcms__popup {opacity: 1; visibility: visible; }
@@ -219,10 +241,32 @@
 	#contacts .contacts_ya_map {position: relative; float: right; width: 50vw; height: 31vw; margin: -2vw 5vw 0 0; border-radius: 1vw; overflow: hidden;}
 	#contacts .contacts_ya_map iframe {width: 100%; height: 100%;}
 	
+	#disclosure {position: relative; width: 100vw; padding: 14vw 0 6.5vw 0;}
+	#disclosure .disclosure_title {position: relative; width: 60vw; margin: 0 0 1.5vw 5vw; text-transform: uppercase; font-size: 285%; color: #000; font-weight: 600; line-height: 115%;}
+	#disclosure .disclosure_subtitle {position: relative; width: 60vw; margin: 0 0 2vw 5vw; color: #ac1b42; font-size: 165%; line-height: 125%;}
+	#disclosure .disclosure_text {position: relative; width: 55vw; margin: 0 0 4vw 5vw; font-size: 165%; line-height: 140%; color: #000;}
+	#disclosure .disclosure_list {position: relative; display: flex; width: 90vw; margin: 0 0 4vw 5vw;}
+	#disclosure .disclosure_list .disclosure_list_item {display: block; position: relative; flex: 1; margin: 0 2.5vw 0 0; padding: 2.5vw 2.5vw 2.25vw 2.5vw; box-sizing: border-box; border: 0.05vw solid #f7f7f7; border-top: 0.3vw solid #ac1b42; background: #fff; text-decoration: none; transition: box-shadow 0.3s ease;}
+	#disclosure .disclosure_list .disclosure_list_item:last-child {margin: 0;}
+	#disclosure .disclosure_list .disclosure_list_item:hover {box-shadow: 0 0.5vw 1.5vw rgba(172, 27, 66, 0.15);}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_img {position: relative; width: 2.75vw; margin: 0 0 1.5vw 0; line-height: 0;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_img img {width: 100%;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_name {position: relative; margin: 0 0 1vw 0; color: #000; font-size: 165%; font-weight: 500; line-height: 125%; transition: color 0.3s ease;}
+	#disclosure .disclosure_list .disclosure_list_item:hover .disclosure_list_item_name {color: #ac1b42;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_text {position: relative; margin: 0 0 2vw 0; color: #505050; line-height: 140%;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_meta {position: relative; display: flex; justify-content: space-between; align-items: baseline; font-size: 95%; color: #ac1b42;}
+	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_meta .disclosure_list_item_size {color: #505050; text-transform: uppercase;}
+	#disclosure .disclosure_back {position: relative; width: 90vw; margin: 0 0 0 5vw;}
+	#disclosure .disclosure_back a {color: #505050; text-decoration: none;}
+	#disclosure .disclosure_back a:hover {color: #ac1b42;}
+
 	footer {position: relative; width: 100vw; background: #f7f7f7; padding: 3vw 0; text-align: center;}
 	footer .footer_content {position: relative; width: 90vw; margin: 0 auto;}
 	footer .footer_content p {font-size: 100%; margin: 0.5vw 0; color: #505050;}
-	
+	footer .footer_content .footer_link {margin: 1.5vw 0 0 0;}
+	footer .footer_content .footer_link a {color: #505050; text-decoration: none; border-bottom: 0.05vw solid rgba(80, 80, 80, 0.3); padding: 0 0 0.25vw 0; transition: color 0.3s ease, border-color 0.3s ease;}
+	footer .footer_content .footer_link a:hover {color: #ac1b42; border-color: #ac1b42;}
+
 	.vcms__popup-check, .vcms__popup {display: none;}
 		
 }

@@ -60,7 +60,22 @@ const translations = {
 		// Footer
 		footer_rights: "© Все права защищены. ООО \"БЕРЕТТА КОНКРИТ ТЕХНОЛОДЖИ\", 2020—2025",
 		footer_inn: "ИНН 9715390901",
-		footer_ogrn: "ОГРН 1207700377070"
+		footer_ogrn: "ОГРН 1207700377070",
+		footer_disclosure: "Стандарты раскрытия информации",
+
+		// Disclosure
+		disclosure_page_title: "Стандарты раскрытия информации — Beretta",
+		disclosure_title: "Стандарты раскрытия информации",
+		disclosure_subtitle: "Охрана труда и техника безопасности",
+		disclosure_text: "Информация по технике безопасности и охране труда в ООО \"БЕРЕТТА КОНКРИТ ТЕХНОЛОДЖИ\". Ниже опубликованы результаты специальной оценки условий труда на рабочих местах предприятия.",
+		disclosure_doc1_name: "Сводная ведомость результатов проведения специальной оценки условий труда",
+		disclosure_doc1_text: "Классы условий труда по рабочим местам предприятия, установленные по результатам специальной оценки.",
+		disclosure_doc1_meta: "PDF · 2,5 МБ",
+		disclosure_doc2_name: "Перечень рекомендуемых мероприятий по улучшению условий труда",
+		disclosure_doc2_text: "Мероприятия, рекомендованные к реализации по итогам специальной оценки условий труда.",
+		disclosure_doc2_meta: "PDF · 0,4 МБ",
+		disclosure_open: "Открыть →",
+		disclosure_back: "← На главную"
 	},
 	
 	en: {
@@ -123,7 +138,22 @@ const translations = {
 		// Footer
 		footer_rights: "© All rights reserved. BERETTA CONCRETE TECHNOLOGY LLC, 2020—2025",
 		footer_inn: "TIN 9715390901",
-		footer_ogrn: "PSRN 1207700377070"
+		footer_ogrn: "PSRN 1207700377070",
+		footer_disclosure: "Information disclosure standards",
+
+		// Disclosure
+		disclosure_page_title: "Information Disclosure Standards — Beretta",
+		disclosure_title: "Information disclosure standards",
+		disclosure_subtitle: "Occupational health and safety",
+		disclosure_text: "Occupational health and safety information of BERETTA CONCRETE TECHNOLOGY LLC. Below are the results of the special assessment of working conditions at the company's workplaces.",
+		disclosure_doc1_name: "Summary report on the results of the special assessment of working conditions",
+		disclosure_doc1_text: "Working condition classes for the company's workplaces established by the special assessment.",
+		disclosure_doc1_meta: "PDF · 2.5 MB",
+		disclosure_doc2_name: "List of recommended measures to improve working conditions",
+		disclosure_doc2_text: "Measures recommended for implementation following the special assessment of working conditions.",
+		disclosure_doc2_meta: "PDF · 0.4 MB",
+		disclosure_open: "Open →",
+		disclosure_back: "← Back to home"
 	},
 	
 	it: {
@@ -186,7 +216,22 @@ const translations = {
 		// Footer
 		footer_rights: "© Tutti i diritti riservati. BERETTA CONCRETE TECHNOLOGY LLC, 2020—2025",
 		footer_inn: "TIN 9715390901",
-		footer_ogrn: "PSRN 1207700377070"
+		footer_ogrn: "PSRN 1207700377070",
+		footer_disclosure: "Standard di divulgazione delle informazioni",
+
+		// Disclosure
+		disclosure_page_title: "Standard di divulgazione delle informazioni — Beretta",
+		disclosure_title: "Standard di divulgazione delle informazioni",
+		disclosure_subtitle: "Salute e sicurezza sul lavoro",
+		disclosure_text: "Informazioni su salute e sicurezza sul lavoro di BERETTA CONCRETE TECHNOLOGY LLC. Di seguito sono pubblicati i risultati della valutazione speciale delle condizioni di lavoro nelle postazioni dell'azienda.",
+		disclosure_doc1_name: "Prospetto riepilogativo dei risultati della valutazione speciale delle condizioni di lavoro",
+		disclosure_doc1_text: "Classi delle condizioni di lavoro delle postazioni aziendali stabilite in base ai risultati della valutazione speciale.",
+		disclosure_doc1_meta: "PDF · 2,5 MB",
+		disclosure_doc2_name: "Elenco delle misure raccomandate per il miglioramento delle condizioni di lavoro",
+		disclosure_doc2_text: "Misure raccomandate per l'attuazione a seguito della valutazione speciale delle condizioni di lavoro.",
+		disclosure_doc2_meta: "PDF · 0,4 MB",
+		disclosure_open: "Apri →",
+		disclosure_back: "← Torna alla home"
 	}
 };
 
@@ -201,8 +246,9 @@ function switchLanguage(lang) {
 	// Обновляем атрибут lang в HTML
 	document.documentElement.setAttribute('lang', lang);
 	
-	// Обновляем title
-	document.title = translations[lang].title;
+	// Обновляем title (у внутренних страниц свой ключ в data-title-key)
+	const titleKey = document.body.getAttribute('data-title-key') || 'title';
+	document.title = translations[lang][titleKey] || translations[lang].title;
 	
 	// Обновляем все элементы с data-i18n
 	document.querySelectorAll('[data-i18n]').forEach(element => {
