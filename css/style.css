@@ -245,9 +245,10 @@
 	#disclosure .disclosure_title {position: relative; width: 60vw; margin: 0 0 1.5vw 5vw; text-transform: uppercase; font-size: 285%; color: #000; font-weight: 600; line-height: 115%;}
 	#disclosure .disclosure_subtitle {position: relative; width: 60vw; margin: 0 0 2vw 5vw; color: #ac1b42; font-size: 165%; line-height: 125%;}
 	#disclosure .disclosure_text {position: relative; width: 55vw; margin: 0 0 4vw 5vw; font-size: 165%; line-height: 140%; color: #000;}
-	#disclosure .disclosure_list {position: relative; display: flex; width: 90vw; margin: 0 0 4vw 5vw;}
-	#disclosure .disclosure_list .disclosure_list_item {display: block; position: relative; flex: 1; margin: 0 2.5vw 0 0; padding: 2.5vw 2.5vw 2.25vw 2.5vw; box-sizing: border-box; border: 0.05vw solid #f7f7f7; border-top: 0.3vw solid #ac1b42; background: #fff; text-decoration: none; transition: box-shadow 0.3s ease;}
-	#disclosure .disclosure_list .disclosure_list_item:last-child {margin: 0;}
+	#disclosure .disclosure_list {position: relative; display: flex; flex-wrap: wrap; width: 90vw; margin: 0 0 4vw 5vw;}
+	#disclosure .disclosure_list .disclosure_list_item {display: block; position: relative; flex: 0 0 43.75vw; margin: 0 2.5vw 2.5vw 0; padding: 2.5vw 2.5vw 2.25vw 2.5vw; box-sizing: border-box; border: 0.05vw solid #f7f7f7; border-top: 0.3vw solid #ac1b42; background: #fff; text-decoration: none; transition: box-shadow 0.3s ease;}
+	#disclosure .disclosure_list .disclosure_list_item:nth-child(2n) {margin-right: 0;}
+	#disclosure .disclosure_list .disclosure_list_item:nth-last-child(-n+2) {margin-bottom: 0;}
 	#disclosure .disclosure_list .disclosure_list_item:hover {box-shadow: 0 0.5vw 1.5vw rgba(172, 27, 66, 0.15);}
 	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_img {position: relative; width: 2.75vw; margin: 0 0 1.5vw 0; line-height: 0;}
 	#disclosure .disclosure_list .disclosure_list_item .disclosure_list_item_img img {width: 100%;}
