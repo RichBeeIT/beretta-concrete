@@ -74,8 +74,8 @@ const translations = {
 		disclosure_doc2_name: "Перечень рекомендуемых мероприятий по улучшению условий труда",
 		disclosure_doc2_text: "Мероприятия, рекомендованные к реализации по итогам специальной оценки условий труда.",
 		disclosure_doc2_meta: "PDF · 0,4 МБ · 2025",
-		disclosure_doc3_meta: "PDF · 1,4 МБ · 2026",
-		disclosure_doc4_meta: "PDF · 0,5 МБ · 2026",
+		disclosure_doc3_meta: "PDF · 1,3 МБ · 2026",
+		disclosure_doc4_meta: "PDF · 0,4 МБ · 2026",
 		disclosure_open: "Открыть →",
 		disclosure_back: "← На главную"
 	},
@@ -154,8 +154,8 @@ const translations = {
 		disclosure_doc2_name: "List of recommended measures to improve working conditions",
 		disclosure_doc2_text: "Measures recommended for implementation following the special assessment of working conditions.",
 		disclosure_doc2_meta: "PDF · 0.4 MB · 2025",
-		disclosure_doc3_meta: "PDF · 1.4 MB · 2026",
-		disclosure_doc4_meta: "PDF · 0.5 MB · 2026",
+		disclosure_doc3_meta: "PDF · 1.3 MB · 2026",
+		disclosure_doc4_meta: "PDF · 0.4 MB · 2026",
 		disclosure_open: "Open →",
 		disclosure_back: "← Back to home"
 	},
@@ -234,8 +234,8 @@ const translations = {
 		disclosure_doc2_name: "Elenco delle misure raccomandate per il miglioramento delle condizioni di lavoro",
 		disclosure_doc2_text: "Misure raccomandate per l'attuazione a seguito della valutazione speciale delle condizioni di lavoro.",
 		disclosure_doc2_meta: "PDF · 0,4 MB · 2025",
-		disclosure_doc3_meta: "PDF · 1,4 MB · 2026",
-		disclosure_doc4_meta: "PDF · 0,5 MB · 2026",
+		disclosure_doc3_meta: "PDF · 1,3 MB · 2026",
+		disclosure_doc4_meta: "PDF · 0,4 MB · 2026",
 		disclosure_open: "Apri →",
 		disclosure_back: "← Torna alla home"
 	}
